@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Kelompok 7 · Teknik Informatika</title>
+<meta name="description" content="Portofolio mahasiswa Kelompok 7 - Politeknik Aceh Selatan. Menampilkan profil, skill, dan proyek pemrograman.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-theme="dark">
+<a href="#main" class="skip-link">Lompat ke konten utama</a>
+
+<header class="site-header">
+  <div class="editor-topbar">
+    <div class="editor-dots"><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span></div>
+    <span class="editor-path">kelompok-7 › portofolio-mahasiswa › index</span>
+  </div>
+  <nav class="navbar">
+    <a class="brand" href="index.html">portofolio<span class="accent">.kelompok7</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰ menu</button>
+    <ul class="nav-tabs" id="navTabs">
+      <li><a href="index.html">index</a></li>
+      <li><a href="pages/daftar.html">daftar</a></li>
+      <li><a href="pages/detail.html">detail</a></li>
+      <li><a href="pages/form.html">form</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti mode tampilan">☾ gelap</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO / PROFIL SINGKAT ============ -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-comment">portofolio mahasiswa — teknik informatika</p>
+        <h1>Membangun web, satu <span class="accent">commit</span> pada satu waktu.</h1>
+        <p class="lead">
+          Kami Kelompok 7, mahasiswa Program Studi Teknik Informatika, Politeknik Aceh Selatan.
+          Website ini merangkum proyek, kemampuan teknis, dan cara menghubungi kami — dibangun
+          dengan HTML, CSS, JavaScript, dan data JSON sebagai bagian dari Mini Project Pemrograman Web 1.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="pages/daftar.html">Lihat semua proyek</a>
+          <a class="btn btn-ghost" href="pages/form.html">Hubungi kami</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="avatar">K7</div>
+        <h3>Kelompok 7</h3>
+        <p class="role">Web Developer &amp; Designer</p>
+        <ul class="contact-mini">
+          <li><span class="k">Prodi</span> <span>Teknik Informatika</span></li>
+          <li><span class="k">Kampus</span> <span>Politeknik Aceh Selatan</span></li>
+          <li><span class="k">Tema</span> <span>Portofolio Mahasiswa</span></li>
+          <li><span class="k">Tahun</span> <span>2026</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ SKILL (fitur tambahan opsional) ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Kemampuan tim</p>
+          <h2>Skill &amp; teknologi</h2>
+          <p class="desc">Progres kemampuan tim, ditampilkan secara relatif berdasarkan pengalaman proyek yang telah dikerjakan.</p>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-row">
+          <div class="skill-top"><span>HTML &amp; CSS</span><span class="pct">90%</span></div>
+          <div class="skill-track"><div class="skill-fill" data-percent="90"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-top"><span>JavaScript (DOM &amp; Event)</span><span class="pct">85%</span></div>
+          <div class="skill-track"><div class="skill-fill" data-percent="85"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-top"><span>Responsive &amp; Bootstrap</span><span class="pct">80%</span></div>
+          <div class="skill-track"><div class="skill-fill" data-percent="80"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-top"><span>JSON / API sederhana</span><span class="pct">75%</span></div>
+          <div class="skill-track"><div class="skill-fill" data-percent="75"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-top"><span>Git &amp; GitHub</span><span class="pct">78%</span></div>
+          <div class="skill-track"><div class="skill-fill" data-percent="78"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-top"><span>UI/UX &amp; Figma</span><span class="pct">70%</span></div>
+          <div class="skill-track"><div class="skill-fill" data-percent="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROYEK UNGGULAN ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Sorotan</p>
+          <h2>Proyek unggulan</h2>
+          <p class="desc">Beberapa proyek terbaru kami. Lihat daftar lengkap untuk pencarian dan filter berdasarkan kategori atau status.</p>
+        </div>
+        <a class="btn btn-ghost" href="pages/daftar.html">Semua proyek →</a>
+      </div>
+
+      <div class="projects-grid" id="featuredProjects">
+        <!-- Diisi otomatis oleh script.js dari data/data-portofolio.json -->
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Kelompok 7 — Portofolio Mahasiswa</h4>
+        <p>Program Studi Teknik Informatika, Politeknik Aceh Selatan. Dibangun untuk Mini Project Pemrograman Web 1, 2026.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="pages/daftar.html">Daftar Proyek</a></li>
+          <li><a href="pages/form.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Anggota Kelompok</h4>
+        <ul>
+          <li>Nama Anggota 1 — NIM — Project Leader</li>
+          <li>Nama Anggota 2 — NIM — UI/UX Designer</li>
+          <li>Nama Anggota 3 — NIM — Frontend HTML/CSS</li>
+          <li>Nama Anggota 4 — NIM — JavaScript Developer</li>
+          <li>Nama Anggota 5 — NIM — Data &amp; Git Manager</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kelompok 7 · Teknik Informatika</span>
+      <span>repo: github.com/kelompok7/portofolio-mahasiswa</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
