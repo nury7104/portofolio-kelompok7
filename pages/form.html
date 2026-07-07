@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak · Portofolio Kelompok 7</title>
+<meta name="description" content="Hubungi Kelompok 7 melalui form kontak.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-theme="dark">
+<a href="#main" class="skip-link">Lompat ke konten utama</a>
+
+<header class="site-header">
+  <div class="editor-topbar">
+    <div class="editor-dots"><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span></div>
+    <span class="editor-path">kelompok-7 › portofolio-mahasiswa › pages › form.html</span>
+  </div>
+  <nav class="navbar">
+    <a class="brand" href="../index.html">portofolio<span class="accent">.kelompok7</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰ menu</button>
+    <ul class="nav-tabs" id="navTabs">
+      <li><a href="../index.html">index</a></li>
+      <li><a href="daftar.html">daftar</a></li>
+      <li><a href="detail.html">detail</a></li>
+      <li><a href="form.html">form</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti mode tampilan">☾ gelap</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section" style="border-bottom:none;">
+    <div class="container">
+      <p class="eyebrow">Kontak</p>
+      <h2 style="font-family:var(--font-display); font-size:clamp(1.6rem,3vw,2.3rem); margin:0 0 8px;">Hubungi kami</h2>
+      <p class="desc" style="margin-bottom:28px;">Punya pertanyaan, tawaran magang, atau ingin berkolaborasi? Isi form di bawah ini.</p>
+
+      <form class="form-card" id="contactForm" novalidate>
+        <div class="field" id="fieldNama">
+          <label for="inputNama">Nama lengkap <span class="req">*</span></label>
+          <input type="text" id="inputNama" name="nama" placeholder="Nama Anda" autocomplete="name">
+          <p class="error-msg">Nama wajib diisi.</p>
+        </div>
+
+        <div class="field" id="fieldEmail">
+          <label for="inputEmail">Alamat email <span class="req">*</span></label>
+          <input type="email" id="inputEmail" name="email" placeholder="nama@email.com" autocomplete="email">
+          <p class="error-msg">Masukkan alamat email yang valid.</p>
+        </div>
+
+        <div class="field" id="fieldPesan">
+          <label for="inputPesan">Pesan <span class="req">*</span></label>
+          <textarea id="inputPesan" name="pesan" placeholder="Tuliskan pesan Anda (minimal 20 karakter)"></textarea>
+          <p class="hint">Minimal 20 karakter.</p>
+          <p class="error-msg">Pesan harus terdiri dari minimal 20 karakter.</p>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Kirim pesan</button>
+      </form>
+
+      <div class="confirm-card" id="confirmCard">
+        <h3>✓ Pesan terkirim</h3>
+        <p>Terima kasih, pesan Anda telah kami terima dengan ringkasan berikut:</p>
+        <div class="row"><span class="k">Nama</span><span id="confirmNama"></span></div>
+        <div class="row"><span class="k">Email</span><span id="confirmEmail"></span></div>
+        <div class="row"><span class="k">Pesan</span><span id="confirmPesan"></span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Kelompok 7 — Portofolio Mahasiswa</h4>
+        <p>Program Studi Teknik Informatika, Politeknik Aceh Selatan. Dibangun untuk Mini Project Pemrograman Web 1, 2026.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="daftar.html">Daftar Proyek</a></li>
+          <li><a href="form.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Anggota Kelompok</h4>
+        <ul>
+          <li>Nama Anggota 1 — NIM — Project Leader</li>
+          <li>Nama Anggota 2 — NIM — UI/UX Designer</li>
+          <li>Nama Anggota 3 — NIM — Frontend HTML/CSS</li>
+          <li>Nama Anggota 4 — NIM — JavaScript Developer</li>
+          <li>Nama Anggota 5 — NIM — Data &amp; Git Manager</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kelompok 7 · Teknik Informatika</span>
+      <span>repo: github.com/kelompok7/portofolio-mahasiswa</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

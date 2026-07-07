@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftar Proyek · Portofolio Kelompok 7</title>
+<meta name="description" content="Daftar proyek portofolio Kelompok 7 lengkap dengan pencarian dan filter kategori/status.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-theme="dark">
+<a href="#main" class="skip-link">Lompat ke konten utama</a>
+
+<header class="site-header">
+  <div class="editor-topbar">
+    <div class="editor-dots"><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span></div>
+    <span class="editor-path">kelompok-7 › portofolio-mahasiswa › pages › daftar.html</span>
+  </div>
+  <nav class="navbar">
+    <a class="brand" href="../index.html">portofolio<span class="accent">.kelompok7</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰ menu</button>
+    <ul class="nav-tabs" id="navTabs">
+      <li><a href="../index.html">index</a></li>
+      <li><a href="daftar.html">daftar</a></li>
+      <li><a href="detail.html">detail</a></li>
+      <li><a href="form.html">form</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti mode tampilan">☾ gelap</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section" style="border-bottom:none; padding-bottom: 0;">
+    <div class="container">
+      <p class="eyebrow">Katalog</p>
+      <h2 style="font-family:var(--font-display); font-size:clamp(1.6rem,3vw,2.3rem); margin:0 0 8px;">Daftar proyek portofolio</h2>
+      <p class="desc" style="margin-bottom:28px;">Cari berdasarkan nama proyek, atau saring berdasarkan kategori dan status pengerjaan.</p>
+
+      <form class="toolbar" role="search" onsubmit="return false;">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="text" id="searchInput" placeholder="Cari nama proyek... misal: Dashboard" aria-label="Cari proyek berdasarkan nama">
+        </div>
+        <div class="filter-group">
+          <select id="categoryFilter" class="filter-select" aria-label="Filter kategori">
+            <option value="semua">Semua kategori</option>
+            <option value="Web">Web</option>
+            <option value="UI/UX">UI/UX</option>
+            <option value="Mobile">Mobile</option>
+            <option value="Data">Data</option>
+          </select>
+          <select id="statusFilter" class="filter-select" aria-label="Filter status">
+            <option value="semua">Semua status</option>
+            <option value="Selesai">Selesai</option>
+            <option value="Berjalan">Berjalan</option>
+          </select>
+        </div>
+      </form>
+
+      <p class="results-count" id="resultsCount">Memuat data proyek…</p>
+      <div class="projects-grid" id="projectsGrid"></div>
+      <div class="empty-state" id="emptyState" style="display:none;">
+        Tidak ada proyek yang cocok dengan pencarian atau filter ini.<br>
+        Coba ubah kata kunci atau pilih "Semua kategori" / "Semua status".
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Kelompok 7 — Portofolio Mahasiswa</h4>
+        <p>Program Studi Teknik Informatika, Politeknik Aceh Selatan. Dibangun untuk Mini Project Pemrograman Web 1, 2026.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="daftar.html">Daftar Proyek</a></li>
+          <li><a href="form.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Anggota Kelompok</h4>
+        <ul>
+          <li>Nama Anggota 1 — NIM — Project Leader</li>
+          <li>Nama Anggota 2 — NIM — UI/UX Designer</li>
+          <li>Nama Anggota 3 — NIM — Frontend HTML/CSS</li>
+          <li>Nama Anggota 4 — NIM — JavaScript Developer</li>
+          <li>Nama Anggota 5 — NIM — Data &amp; Git Manager</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kelompok 7 · Teknik Informatika</span>
+      <span>repo: github.com/kelompok7/portofolio-mahasiswa</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

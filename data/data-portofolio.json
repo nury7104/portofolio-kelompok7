@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "namaProyek": "SiKegiatan - Info Kegiatan Kampus",
+    "kategori": "Web",
+    "tahun": 2026,
+    "teknologi": ["HTML", "CSS", "JavaScript", "JSON"],
+    "status": "Selesai",
+    "deskripsi": "Website informasi kegiatan kampus dengan fitur pencarian dan filter kategori seminar, workshop, lomba, serta pelatihan.",
+    "linkDemo": "https://github.com/kelompok7/sikegiatan"
+  },
+  {
+    "id": 2,
+    "namaProyek": "UMKM Corner - Katalog Produk Lokal",
+    "kategori": "Web",
+    "tahun": 2026,
+    "teknologi": ["HTML", "CSS", "Bootstrap", "JavaScript"],
+    "status": "Selesai",
+    "deskripsi": "Katalog produk UMKM lokal dengan pencarian, filter stok, dan simulasi form pemesanan berbasis data JSON.",
+    "linkDemo": "https://github.com/kelompok7/umkm-corner"
+  },
+  {
+    "id": 3,
+    "namaProyek": "MobiTrack - Aplikasi Pelacak Kebiasaan",
+    "kategori": "Mobile",
+    "tahun": 2025,
+    "teknologi": ["Figma", "HTML", "CSS"],
+    "status": "Selesai",
+    "deskripsi": "Purwarupa aplikasi mobile untuk memantau kebiasaan harian mahasiswa, dirancang dengan pendekatan mobile-first.",
+    "linkDemo": "https://github.com/kelompok7/mobitrack"
+  },
+  {
+    "id": 4,
+    "namaProyek": "DesignSprint - Redesain UI Portal Akademik",
+    "kategori": "UI/UX",
+    "tahun": 2025,
+    "teknologi": ["Figma", "Design System"],
+    "status": "Berjalan",
+    "deskripsi": "Studi UI/UX untuk merancang ulang tampilan portal akademik kampus agar lebih ramah pengguna dan responsif.",
+    "linkDemo": "https://github.com/kelompok7/designsprint"
+  },
+  {
+    "id": 5,
+    "namaProyek": "DataVisu - Dashboard Statistik Mahasiswa",
+    "kategori": "Data",
+    "tahun": 2026,
+    "teknologi": ["JavaScript", "Chart.js", "JSON"],
+    "status": "Berjalan",
+    "deskripsi": "Dashboard visualisasi data statistik jumlah mahasiswa per prodi menggunakan grafik interaktif sederhana.",
+    "linkDemo": "https://github.com/kelompok7/datavisu"
+  },
+  {
+    "id": 6,
+    "namaProyek": "LabReserve - Reservasi Laboratorium",
+    "kategori": "Web",
+    "tahun": 2025,
+    "teknologi": ["HTML", "CSS", "JavaScript"],
+    "status": "Selesai",
+    "deskripsi": "Simulasi sistem reservasi laboratorium komputer lengkap dengan validasi form dan filter status ketersediaan.",
+    "linkDemo": "https://github.com/kelompok7/labreserve"
+  },
+  {
+    "id": 7,
+    "namaProyek": "WisataAcehSel - Portal Wisata Lokal",
+    "kategori": "Web",
+    "tahun": 2026,
+    "teknologi": ["HTML", "CSS", "JavaScript", "API"],
+    "status": "Berjalan",
+    "deskripsi": "Portal informasi destinasi wisata lokal Aceh Selatan dengan fitur pencarian, filter kategori, dan estimasi biaya.",
+    "linkDemo": "https://github.com/kelompok7/wisata-acehsel"
+  },
+  {
+    "id": 8,
+    "namaProyek": "TaskFlow - Manajemen Tugas Kelompok",
+    "kategori": "Data",
+    "tahun": 2025,
+    "teknologi": ["JavaScript", "LocalStorage", "JSON"],
+    "status": "Selesai",
+    "deskripsi": "Aplikasi pencatatan tugas kelompok dengan label prioritas dan status pengerjaan untuk memudahkan koordinasi tim.",
+    "linkDemo": "https://github.com/kelompok7/taskflow"
+  }
+]
